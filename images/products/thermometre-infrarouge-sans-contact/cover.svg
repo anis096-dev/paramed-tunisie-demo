@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Thermomètre Infrarouge Sans Contact">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f0f9ff"/>
+      <stop offset="1" stop-color="#dbeefe"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="52%">
+      <stop offset="0" stop-color="#bae6fd" stop-opacity="0.85"/>
+      <stop offset="0.65" stop-color="#e0f2fe" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#f0f9ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="blue-deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#0ea5e9" opacity="0.14"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0369a1" flood-opacity="0.22"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="400" cy="400" r="290" fill="url(#halo)"/>
+  <circle cx="400" cy="400" r="255" fill="none" stroke="#7dd3fc" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="3 10"/>
+  <ellipse cx="400" cy="650" rx="215" ry="26" fill="#0369a1" opacity="0.10" filter="url(#soft)"/>
+
+  <g transform="translate(400 400) rotate(0) scale(1) translate(-400 -400)" filter="url(#shadow)">
+        <g>
+      <g transform="translate(392 420) rotate(-14)">
+        <rect x="-110" y="-58" width="340" height="120" rx="40" fill="#ffffff" stroke="#0284c7" stroke-width="5"/>
+        <rect x="-150" y="-34" width="70" height="72" rx="22" fill="url(#blue-deep)"/>
+        <circle cx="-146" cy="2" r="16" fill="#0f172a"/>
+        <circle cx="-146" cy="2" r="7" fill="#38bdf8"/>
+        <rect x="-70" y="-38" width="128" height="80" rx="14" fill="url(#screen)"/>
+        <text x="-56" y="10" font-family="'Segoe UI',Arial,sans-serif" font-size="30" font-weight="700" fill="#e0f2fe">36.6</text>
+        <text x="28" y="8" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="600" fill="#7dd3fc">°C</text>
+        <path d="M-56 24h84" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="126" cy="-14" r="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+        <circle cx="126" cy="-14" r="6" fill="#0284c7"/>
+        <rect x="150" y="-30" width="56" height="30" rx="12" fill="#f0f9ff" stroke="#bae6fd" stroke-width="3"/>
+        <path d="M-56 62h50" stroke="#bae6fd" stroke-width="4" stroke-linecap="round"/>
+        <path d="M20 -58v-58c0-22 16-38 38-38" fill="none" stroke="#0369a1" stroke-width="22" stroke-linecap="round"/>
+        <path d="M20 -58v-58c0-22 16-38 38-38" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(220 260)">
+        <path d="M-40 40l-46 34M-52 8l-58 12M-20 66l-22 44" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+        <circle cx="0" cy="0" r="10" fill="#0284c7"/>
+      </g>
+      <text x="250" y="620" font-family="'Segoe UI',Arial,sans-serif" font-size="10" font-weight="700" fill="#0369a1" letter-spacing="3">INFRARED · 1 SEC</text>
+    </g>
+  </g>
+
+    <g transform="translate(688 168)" opacity="0.9">
+    <path d="M44 42a22 22 0 1 1-22-22 17 17 0 0 0 22 22z" fill="#7dd3fc"/>
+  </g>
+  <g transform="translate(96 600)" opacity="0.8">
+    <path d="M34 32a17 17 0 1 1-17-17 13 13 0 0 0 17 17z" fill="#bae6fd"/>
+  </g>
+  <path d="M620 640h96" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M644 662h72" stroke="#bae6fd" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <g transform="translate(48 52)">
+      <rect width="34" height="34" rx="9" fill="url(#blue)"/>
+      <path d="M24.5 20.3a7 7 0 1 1-7.6-7.7 5.4 5.4 0 0 0 7.6 7.7z" fill="#fff"/>
+      <text x="46" y="15" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="2">PARAMED</text>
+      <text x="46" y="31" font-size="9" font-weight="600" fill="#0284c7" letter-spacing="3.4">TUNISIE · 2026</text>
+    </g>
+    <text x="752" y="70" text-anchor="end" font-size="10" font-weight="700" fill="#0369a1" letter-spacing="2.6" opacity="0.65">Diagnostic &amp; Surveillance</text>
+    <g transform="translate(48 730)">
+      <rect width="196" height="26" rx="13" fill="#ffffff" fill-opacity="0.82" stroke="#bae6fd"/>
+      <circle cx="16" cy="13" r="4" fill="#059669"/>
+      <text x="28" y="17" font-size="9.5" font-weight="700" fill="#0369a1" letter-spacing="1.8">CE · ISO 13485</text>
+    </g>
+    <text x="752" y="747" text-anchor="end" font-size="9.5" font-weight="700" fill="#0369a1" letter-spacing="2.4" opacity="0.7">VUE D'ENSEMBLE</text>
+  </g>
+</svg>

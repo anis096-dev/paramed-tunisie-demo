@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /checkout
+Disallow: /login
+Allow: /
+
+Sitemap: https://anis096-dev.github.io/paramed-tunisie-demo/sitemap.xml

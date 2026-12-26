@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/checkout</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/devis</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/track-order</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo?category=diagnostic-monitoring#catalogue</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo?category=mobilite-reeducation#catalogue</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo?category=respiratoire-soins-a-domicile#catalogue</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo?category=orthopedie-premiers-secours#catalogue</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/tensiometre-electronique-brassard-pro</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/oxymetre-de-pouls-oled</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/nebuliseur-a-compresseur-silencieux</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/fauteuil-roulant-pliable-leger</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/thermometre-infrarouge-sans-contact</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/attelle-de-genou-articulee</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/glucometre-digital-50-bandelettes</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/products/stethoscope-cardiologique-double-pavillon</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/legal/cgv</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/legal/returns_warranty</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/legal/privacy</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://anis096-dev.github.io/paramed-tunisie-demo/legal/mentions_legales</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
+</urlset>
